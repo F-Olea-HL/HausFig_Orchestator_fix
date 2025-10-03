@@ -15,23 +15,23 @@ MonoBehaviour:
   m_GroupName: Scenarios
   m_GUID: 79d163d3ce0c84f49aa37feea125bfb3
   m_SerializeEntries:
-  - m_GUID: 955e3a5f572e044da82135f93e5f313e
-    m_Address: scenario.64094b5d-a3bd-4ab2-a1d4-12391f8b0295.lightmaps
+  - m_GUID: 2e2fabf13b89c4203ba1ad4733388073
+    m_Address: scenario.f05c0d0a-2efc-412a-a1d9-0b00858ae2d1.metadata
     m_ReadOnly: 0
     m_SerializedLabels:
-    - scenario.64094b5d-a3bd-4ab2-a1d4-12391f8b0295
+    - scenario.f05c0d0a-2efc-412a-a1d9-0b00858ae2d1
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 9c255f7c55c3f4f6cb53d86de9d83649
-    m_Address: scenario.64094b5d-a3bd-4ab2-a1d4-12391f8b0295.metadata
+  - m_GUID: 507fca56c23194775a485901d0d59dea
+    m_Address: scenario.f05c0d0a-2efc-412a-a1d9-0b00858ae2d1.scene
     m_ReadOnly: 0
     m_SerializedLabels:
-    - scenario.64094b5d-a3bd-4ab2-a1d4-12391f8b0295
+    - scenario.f05c0d0a-2efc-412a-a1d9-0b00858ae2d1
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: ef9a401180d5f45769c959d8e2878b05
-    m_Address: scenario.64094b5d-a3bd-4ab2-a1d4-12391f8b0295.scene
+  - m_GUID: d3220bd29d61646a9acbc0c4cc382639
+    m_Address: scenario.f05c0d0a-2efc-412a-a1d9-0b00858ae2d1.lightmaps
     m_ReadOnly: 0
     m_SerializedLabels:
-    - scenario.64094b5d-a3bd-4ab2-a1d4-12391f8b0295
+    - scenario.f05c0d0a-2efc-412a-a1d9-0b00858ae2d1
     FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 6d40d5ac36ace45ee9a68a4556f2ad78, type: 2}

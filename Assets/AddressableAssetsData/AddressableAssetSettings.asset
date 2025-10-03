@@ -17,7 +17,7 @@ MonoBehaviour:
     serializedVersion: 2
     Hash: 00000000000000000000000000000000
   m_OptimizeCatalogSize: 0
-  m_BuildRemoteCatalog: 0
+  m_BuildRemoteCatalog: 1
   m_BundleLocalCatalog: 0
   m_CatalogRequestsTimeout: 0
   m_DisableCatalogUpdateOnStart: 0
@@ -101,7 +101,7 @@ MonoBehaviour:
       - m_Id: 0cb0f6689afd340efb9036d42afc77a0
         m_Value: '{UnityEngine.AddressableAssets.Addressables.RuntimePath}/[BuildTarget]'
       - m_Id: 1d03bac4ffe2d417ca1f11199d2fa981
-        m_Value: https://zxinyazelhoblltcpzov.supabase.co/storage/v1/object/public/scenarios-storage/scenarios/64094b5d-a3bd-4ab2-a1d4-12391f8b0295/
+        m_Value: https://zxinyazelhoblltcpzov.supabase.co/storage/v1/object/public/scenarios-storage/scenarios/9f589d38-9b27-4752-b0f3-86bd2171a102/
       - m_Id: 3ac0bb96b517d44ecb5396defdc1ec3f
         m_Value: '[UnityEngine.AddressableAssets.Addressables.BuildPath]/[BuildTarget]'
       - m_Id: 580f6528acf0b4c998449bbabf7f2efc
@@ -115,7 +115,7 @@ MonoBehaviour:
       - m_Id: d0c9d71a632294327a7ef75ce0a80be4
         m_Value: https://zxinyazelhoblltcpzov.supabase.co/storage/v1/object/public/scenarios-storage
       - m_Id: dac661f750567417a83b340349575d92
-        m_Value: https://zxinyazelhoblltcpzov.supabase.co/storage/v1/object/public/scenarios-storage/scenarios/64094b5d-a3bd-4ab2-a1d4-12391f8b0295/
+        m_Value: https://zxinyazelhoblltcpzov.supabase.co/storage/v1/object/public/scenarios-storage/scenarios/9f589d38-9b27-4752-b0f3-86bd2171a102/
       - m_Id: e511cbb8a04894fe688a42206ed3ec9a
         m_Value: https://zxinyazelhoblltcpzov.supabase.co
       - m_Id: ef7ba7328c83b46f7ae74e7dbf76ccc9
@@ -210,6 +210,10 @@ MonoBehaviour:
     - scenario.0ec94cbb-72ad-44cb-b986-dcddb0333281
     - scenario.80c764b4-7d69-49c6-a891-7768aac5d62b
     - scenario.64094b5d-a3bd-4ab2-a1d4-12391f8b0295
+    - scenario.9ac9ad0f-53cc-43ea-9ce8-ee6b46094c70
+    - scenario.aa19f280-e2f9-46fe-b512-dac28e3d5e6e
+    - scenario.9f589d38-9b27-4752-b0f3-86bd2171a102
+    - scenario.f05c0d0a-2efc-412a-a1d9-0b00858ae2d1
   m_SchemaTemplates: []
   m_GroupTemplateObjects:
   - {fileID: 11400000, guid: 9e53df21c61864c31841cd83bf87ba65, type: 2}
