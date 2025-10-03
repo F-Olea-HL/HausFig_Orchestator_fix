@@ -1,0 +1,224 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 468a46d0ae32c3544b7d98094e6448a9, type: 3}
+  m_Name: AddressableAssetSettings
+  m_EditorClassIdentifier: 
+  m_DefaultGroup: 79d163d3ce0c84f49aa37feea125bfb3
+  m_currentHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_OptimizeCatalogSize: 0
+  m_BuildRemoteCatalog: 0
+  m_BundleLocalCatalog: 0
+  m_CatalogRequestsTimeout: 0
+  m_DisableCatalogUpdateOnStart: 0
+  m_InternalIdNamingMode: 0
+  m_InternalBundleIdMode: 1
+  m_AssetLoadMode: 0
+  m_BundledAssetProviderType:
+    m_AssemblyName: Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_ClassName: UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider
+  m_AssetBundleProviderType:
+    m_AssemblyName: Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_ClassName: UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider
+  m_IgnoreUnsupportedFilesInBuild: 0
+  m_UniqueBundleIds: 0
+  m_EnableJsonCatalog: 1
+  m_NonRecursiveBuilding: 1
+  m_AllowNestedBundleFolders: 0
+  m_CCDEnabled: 0
+  m_maxConcurrentWebRequests: 3
+  m_UseUWRForLocalBundles: 0
+  m_BundleTimeout: 0
+  m_BundleRetryCount: 0
+  m_BundleRedirectLimit: -1
+  m_SharedBundleSettings: 0
+  m_SharedBundleSettingsCustomGroupIndex: 0
+  m_ContiguousBundles: 1
+  m_StripUnityVersionFromBundleBuild: 0
+  m_DisableVisibleSubAssetRepresentations: 0
+  m_BuiltInBundleNaming: 0
+  mBuiltInBundleCustomNaming: 
+  m_MonoScriptBundleNaming: 0
+  m_CheckForContentUpdateRestrictionsOption: 0
+  m_MonoScriptBundleCustomNaming: 
+  m_RemoteCatalogBuildPath:
+    m_Id: a532b3116d25a48dfbc13bc3e50e69e2
+  m_RemoteCatalogLoadPath:
+    m_Id: dac661f750567417a83b340349575d92
+  m_ContentStateBuildPathProfileVariableName: <default settings path>
+  m_CustomContentStateBuildPath: 
+  m_ContentStateBuildPath: 
+  m_BuildAddressablesWithPlayerBuild: 2
+  m_overridePlayerVersion: '[UnityEditor.PlayerSettings.bundleVersion]'
+  m_GroupAssets:
+  - {fileID: 11400000, guid: 93e88394031a64173948d494936f1289, type: 2}
+  - {fileID: 11400000, guid: 6cc8b542a9ab6403aa7cc9d51173e036, type: 2}
+  m_BuildSettings:
+    m_LogResourceManagerExceptions: 1
+    m_BundleBuildPath: Temp/com.unity.addressables/AssetBundles
+  m_ProfileSettings:
+    m_Profiles:
+    - m_InheritedParent: 
+      m_Id: aaa776aef77864f5d9f6523b98cfbba2
+      m_ProfileName: Default
+      m_Values:
+      - m_Id: 0cb0f6689afd340efb9036d42afc77a0
+        m_Value: '{UnityEngine.AddressableAssets.Addressables.RuntimePath}/[BuildTarget]'
+      - m_Id: 1d03bac4ffe2d417ca1f11199d2fa981
+        m_Value: 
+      - m_Id: 3ac0bb96b517d44ecb5396defdc1ec3f
+        m_Value: '[UnityEngine.AddressableAssets.Addressables.BuildPath]/[BuildTarget]'
+      - m_Id: 580f6528acf0b4c998449bbabf7f2efc
+        m_Value: '[UnityEditor.EditorUserBuildSettings.activeBuildTarget]'
+      - m_Id: 6e865716788ad4344b812661ed52b253
+        m_Value: 
+      - m_Id: a532b3116d25a48dfbc13bc3e50e69e2
+        m_Value: 'ServerData/[BuildTarget]'
+      - m_Id: ac5a57e73922c4a4e99d2babbfa54e8c
+        m_Value: /Users/fernandoolea/Dev/HausLook/GitHub/HausFig_Orchestator/Assets
+      - m_Id: d0c9d71a632294327a7ef75ce0a80be4
+        m_Value: 
+      - m_Id: dac661f750567417a83b340349575d92
+        m_Value: <undefined>
+      - m_Id: e511cbb8a04894fe688a42206ed3ec9a
+        m_Value: 
+      - m_Id: ef7ba7328c83b46f7ae74e7dbf76ccc9
+        m_Value: 
+    - m_InheritedParent: 
+      m_Id: 3075b0ea09f90453a840366813fe4cb6
+      m_ProfileName: Development
+      m_Values:
+      - m_Id: 0cb0f6689afd340efb9036d42afc77a0
+        m_Value: '{UnityEngine.AddressableAssets.Addressables.RuntimePath}/[BuildTarget]'
+      - m_Id: 1d03bac4ffe2d417ca1f11199d2fa981
+        m_Value: https://zxinyazelhoblltcpzov.supabase.co/storage/v1/object/public/scenarios-storage/scenarios/80c764b4-7d69-49c6-a891-7768aac5d62b/
+      - m_Id: 3ac0bb96b517d44ecb5396defdc1ec3f
+        m_Value: '[UnityEngine.AddressableAssets.Addressables.BuildPath]/[BuildTarget]'
+      - m_Id: 580f6528acf0b4c998449bbabf7f2efc
+        m_Value: '[UnityEditor.EditorUserBuildSettings.activeBuildTarget]'
+      - m_Id: 6e865716788ad4344b812661ed52b253
+        m_Value: 'ServerData/[BuildTarget]'
+      - m_Id: a532b3116d25a48dfbc13bc3e50e69e2
+        m_Value: 'ServerData/[BuildTarget]'
+      - m_Id: ac5a57e73922c4a4e99d2babbfa54e8c
+        m_Value: zxinyazelhoblltcpzov
+      - m_Id: d0c9d71a632294327a7ef75ce0a80be4
+        m_Value: https://zxinyazelhoblltcpzov.supabase.co/storage/v1/object/public/scenarios-storage
+      - m_Id: dac661f750567417a83b340349575d92
+        m_Value: https://zxinyazelhoblltcpzov.supabase.co/storage/v1/object/public/scenarios-storage/scenarios/80c764b4-7d69-49c6-a891-7768aac5d62b/
+      - m_Id: e511cbb8a04894fe688a42206ed3ec9a
+        m_Value: https://zxinyazelhoblltcpzov.supabase.co
+      - m_Id: ef7ba7328c83b46f7ae74e7dbf76ccc9
+        m_Value: https://zxinyazelhoblltcpzov.supabase.co/storage/v1/object/public/scenarios-storage
+    - m_InheritedParent: 
+      m_Id: 39cdbe881f92646708423ccba6a9ba33
+      m_ProfileName: Production
+      m_Values:
+      - m_Id: 0cb0f6689afd340efb9036d42afc77a0
+        m_Value: '{UnityEngine.AddressableAssets.Addressables.RuntimePath}/[BuildTarget]'
+      - m_Id: 1d03bac4ffe2d417ca1f11199d2fa981
+        m_Value: 
+      - m_Id: 3ac0bb96b517d44ecb5396defdc1ec3f
+        m_Value: '[UnityEngine.AddressableAssets.Addressables.BuildPath]/[BuildTarget]'
+      - m_Id: 580f6528acf0b4c998449bbabf7f2efc
+        m_Value: '[UnityEditor.EditorUserBuildSettings.activeBuildTarget]'
+      - m_Id: 6e865716788ad4344b812661ed52b253
+        m_Value: 'ServerData/[BuildTarget]'
+      - m_Id: a532b3116d25a48dfbc13bc3e50e69e2
+        m_Value: 'ServerData/[BuildTarget]'
+      - m_Id: ac5a57e73922c4a4e99d2babbfa54e8c
+        m_Value: vrwngxjagilpyahaiakc
+      - m_Id: d0c9d71a632294327a7ef75ce0a80be4
+        m_Value: https://vrwngxjagilpyahaiakc.supabase.co/storage/v1/object/public/scenarios-storage
+      - m_Id: dac661f750567417a83b340349575d92
+        m_Value: https://vrwngxjagilpyahaiakc.supabase.co/storage/v1/object/public/scenarios-storage
+      - m_Id: e511cbb8a04894fe688a42206ed3ec9a
+        m_Value: https://vrwngxjagilpyahaiakc.supabase.co
+      - m_Id: ef7ba7328c83b46f7ae74e7dbf76ccc9
+        m_Value: https://vrwngxjagilpyahaiakc.supabase.co/storage/v1/object/public/scenarios-storage
+    m_ProfileEntryNames:
+    - m_Id: 0cb0f6689afd340efb9036d42afc77a0
+      m_Name: Local.LoadPath
+      m_InlineUsage: 0
+    - m_Id: 1d03bac4ffe2d417ca1f11199d2fa981
+      m_Name: REMOTE_LOAD_PATH_AUX
+      m_InlineUsage: 0
+    - m_Id: 3ac0bb96b517d44ecb5396defdc1ec3f
+      m_Name: Local.BuildPath
+      m_InlineUsage: 0
+    - m_Id: 580f6528acf0b4c998449bbabf7f2efc
+      m_Name: BuildTarget
+      m_InlineUsage: 0
+    - m_Id: 6e865716788ad4344b812661ed52b253
+      m_Name: REMOTE_BUILD_PATH
+      m_InlineUsage: 0
+    - m_Id: a532b3116d25a48dfbc13bc3e50e69e2
+      m_Name: Remote.BuildPath
+      m_InlineUsage: 0
+    - m_Id: ac5a57e73922c4a4e99d2babbfa54e8c
+      m_Name: SUPABASE_PROJECT_REF
+      m_InlineUsage: 0
+    - m_Id: d0c9d71a632294327a7ef75ce0a80be4
+      m_Name: 'SCENARIOS_STORAGE_URL '
+      m_InlineUsage: 0
+    - m_Id: dac661f750567417a83b340349575d92
+      m_Name: Remote.LoadPath
+      m_InlineUsage: 0
+    - m_Id: e511cbb8a04894fe688a42206ed3ec9a
+      m_Name: SUPABASE_URL
+      m_InlineUsage: 0
+    - m_Id: ef7ba7328c83b46f7ae74e7dbf76ccc9
+      m_Name: REMOTE_LOAD_PATH
+      m_InlineUsage: 0
+    m_ProfileVersion: 1
+  m_LabelTable:
+    m_LabelNames:
+    - default
+    - scenario.6a94e268-b26b-4ace-b39f-057e132f787f
+    - scenario.b468cf1e-bd6b-44f3-b56a-be1e04ac7966
+    - scenario.c08e0867-c109-49d7-b86d-addb660977c2
+    - scenario.80a51c63-2bb7-4602-86c1-f866e7ff13c6
+    - scenario.96f8c63c-b952-4074-84f1-d4e8c068e2a9
+    - scenario.293d6e10-ecc7-4f53-afc1-b1b609a459e4
+    - scenario.0b3a82e8-aeba-4253-aa15-7aa2e1a7c9b5
+    - scenario.0ed3443b-5306-403b-8335-e3a243e3f020
+    - scenario.9c2928e8-419a-4e9e-bb18-d9b3bf00749d
+    - scenario.07a4bf3c-afe6-4d20-adc9-7e7d5d5cd7ce
+    - scenario.bff01496-85e9-4a2d-bfed-6fc966a6ac56
+    - scenario.51bd56a5-4231-470b-a9f1-efa61e9feb13
+    - scenario.cdfb8e32-0fe0-4da1-9659-6583fafb829e
+    - scenario.8fa1e409-ef31-431d-bfe0-1182b539787f
+    - scenario.73f51361-5a82-48ad-b39c-95499ef2be2a
+    - scenario.1b1ddf86-856b-4e16-855e-54a75b84d877
+    - scenario.2e2a1964-4de0-4768-b9bb-4e0e656aaac6
+    - scenario.cfb25b2e-44ab-4f66-a201-d32e22e82f07
+    - scenario.a1343195-8d95-41ea-9c81-7b31cb0c462f
+    - scenario.e1a248c8-d781-44bf-ac1d-27c3a1bd3a62
+    - scenario.67efaec1-9007-46e3-8ad8-e1b365af4693
+    - scenario.6c85fbd0-2004-40f9-aa21-5441a24975c7
+    - scenario.734f17f5-6725-4df2-858c-3a484f2342ea
+    - scenario.0ec94cbb-72ad-44cb-b986-dcddb0333281
+    - scenario.80c764b4-7d69-49c6-a891-7768aac5d62b
+  m_SchemaTemplates: []
+  m_GroupTemplateObjects:
+  - {fileID: 11400000, guid: 9e53df21c61864c31841cd83bf87ba65, type: 2}
+  m_InitializationObjects: []
+  m_CertificateHandlerType:
+    m_AssemblyName: 
+    m_ClassName: 
+  m_ActivePlayerDataBuilderIndex: 2
+  m_DataBuilders:
+  - {fileID: 11400000, guid: 56cfb422efc754af39450cf5612ab2eb, type: 2}
+  - {fileID: 11400000, guid: c6ab546f7ced843acbbee148fbc478d1, type: 2}
+  - {fileID: 11400000, guid: b06c5b89957a2455a9c830074f7af6ee, type: 2}
+  m_ActiveProfileId: 3075b0ea09f90453a840366813fe4cb6

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c1d0758b41174337b1952903b385570, type: 3}
+  m_Name: LoadingTipsConfigScriptable
+  m_EditorClassIdentifier: 
+  tips:
+  - Configura colores y medidas en el panel lateral para ajustar tu proyecto.
+  - "Pulsa el icono de la c\xE1mara para cambiar entre diferentes vistas del ambiente."
+  - Cambia variantes de producto para comparar estilos y precios al instante.
+  - "Edita las dimensiones y ver\xE1s recalculados los totales autom\xE1ticamente."
+  - Alterna materiales y texturas de superficie para visualizar diferentes acabados.
+  - Oculta o muestra elementos del ambiente para evaluar distintas propuestas.
+  - "Revisa el desglose de costes para identificar d\xF3nde optimizar el presupuesto."
+  - "Guarda tu configuraci\xF3n y comparte el enlace con tu equipo."

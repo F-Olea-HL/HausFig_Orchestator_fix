@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <title>%PRODUCT_NAME%</title>
+    <style>
+      html, body { margin: 0; padding: 0; height: 100%; background: transparent !important; }
+      #unity-container { position: fixed; inset: 0; display: grid; place-items: center; background: transparent !important; }
+      #unity-canvas { width: 100vw; height: 100vh; background-color: transparent !important; outline: none; border: 0; display: block; }
+      #unity-loading { display: none !important; }
+    </style>
+  </head>
+  <body>
+    <div id="unity-container" data-bg-color="transparent"
+         data-scenario-id="__SCENARIO_ID__"
+         data-ambient-id="__AMBIENT_ID__">
+      <canvas id="unity-canvas" tabindex="0"></canvas>
+    </div>
+    <div id="unity-loading"></div>
+
+    <!-- Cargar configuración del hosting (Netlify) antes del loader -->
+    <script src="/env.js"></script>
+    <script>
+      (function() {
+        window.__ENV = window.__ENV || {};
+        // Propagar credenciales a HL_BOOT_PARAMS manteniendo compatibilidad
+        window.HL_BOOT_PARAMS = Object.assign({}, window.HL_BOOT_PARAMS || {}, {
+          supabaseUrl: window.__ENV.supabaseUrl || '',
+          supabaseAnonKey: window.__ENV.supabaseAnonKey || ''
+        });
+        console.log('[WebGL Template] __ENV', window.__ENV);
+        console.log('[WebGL Template] HL_BOOT_PARAMS', window.HL_BOOT_PARAMS);
+      })();
+    </script>
+
+    <script>
+      (function() {
+        function getQueryParam(name) {
+          const params = new URLSearchParams(window.location.search);
+          return params.get(name);
+        }
+
+        var container = document.getElementById('unity-container');
+        var bg = getQueryParam('bg') || container.getAttribute('data-bg-color') || 'transparent';
+        document.body.style.background = bg;
+        container.style.background = bg;
+
+        var scenarioId = getQueryParam('scenarioId') || container.getAttribute('data-scenario-id') || '';
+        var ambientId = getQueryParam('ambientId') || container.getAttribute('data-ambient-id') || '';
+
+        window.HL_BOOT_PARAMS = Object.assign({}, window.HL_BOOT_PARAMS || {}, { scenarioId: scenarioId, ambientId: ambientId });
+        console.log('[WebGL Template] HL_BOOT_PARAMS', window.HL_BOOT_PARAMS);
+      })();
+    </script>
+
+    <script src="%UNITY_WEBGL_LOADER_URL%"></script>
+    <script>
+      var canvas = document.querySelector('#unity-canvas');
+      var config = {
+        dataUrl: "%UNITY_WEBGL_DATA_URL%",
+        frameworkUrl: "%UNITY_WEBGL_FRAMEWORK_URL%",
+        codeUrl: "%UNITY_WEBGL_CODE_URL%",
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: "%COMPANY_NAME%",
+        productName: "%PRODUCT_NAME%",
+        productVersion: "%PRODUCT_VERSION%",
+        devicePixelRatio: Number((function(){
+          try {
+            var params = new URLSearchParams(window.location.search);
+            var v = params.get('dpr');
+            if (!v) return (window.devicePixelRatio || 1);
+            var n = Number(v);
+            if (isNaN(n) || n <= 0) return (window.devicePixelRatio || 1);
+            return n; // sin límites superiores
+          } catch (_) {
+            return (window.devicePixelRatio || 1);
+          }
+        })()),
+        webglContextAttributes: { alpha: true, premultipliedAlpha: false, preserveDrawingBuffer: false }
+      };
+
+      createUnityInstance(canvas, config, function(progress) {
+        // Loading callback (simple, sin UI)
+      }).then(function(unityInstance) {
+        var loader = document.getElementById('unity-loading');
+        if (loader) loader.remove();
+        // Reportar métricas al padre periódicamente
+        try {
+          setInterval(function(){
+            var cssW = canvas.clientWidth || 0;
+            var cssH = canvas.clientHeight || 0;
+            var bufW = canvas.width || 0;
+            var bufH = canvas.height || 0;
+            window.parent && window.parent.postMessage({
+              type: 'unity-metrics',
+              dpr: config.devicePixelRatio,
+              css: { w: cssW, h: cssH },
+              buffer: { w: bufW, h: bufH }
+            }, '*');
+          }, 1000);
+        } catch(e) { console.warn('[WebGL Template] metrics report error', e); }
+      }).catch(function(message) {
+        console.error('[WebGL Template] Error creando instancia Unity:', message);
+      });
+    </script>
+  </body>
+  </html>
+
+
