@@ -101,7 +101,7 @@ MonoBehaviour:
       - m_Id: 0cb0f6689afd340efb9036d42afc77a0
         m_Value: '{UnityEngine.AddressableAssets.Addressables.RuntimePath}/[BuildTarget]'
       - m_Id: 1d03bac4ffe2d417ca1f11199d2fa981
-        m_Value: https://zxinyazelhoblltcpzov.supabase.co/storage/v1/object/public/scenarios-storage/scenarios/80c764b4-7d69-49c6-a891-7768aac5d62b/
+        m_Value: https://zxinyazelhoblltcpzov.supabase.co/storage/v1/object/public/scenarios-storage/scenarios/64094b5d-a3bd-4ab2-a1d4-12391f8b0295/
       - m_Id: 3ac0bb96b517d44ecb5396defdc1ec3f
         m_Value: '[UnityEngine.AddressableAssets.Addressables.BuildPath]/[BuildTarget]'
       - m_Id: 580f6528acf0b4c998449bbabf7f2efc
@@ -115,7 +115,7 @@ MonoBehaviour:
       - m_Id: d0c9d71a632294327a7ef75ce0a80be4
         m_Value: https://zxinyazelhoblltcpzov.supabase.co/storage/v1/object/public/scenarios-storage
       - m_Id: dac661f750567417a83b340349575d92
-        m_Value: https://zxinyazelhoblltcpzov.supabase.co/storage/v1/object/public/scenarios-storage/scenarios/80c764b4-7d69-49c6-a891-7768aac5d62b/
+        m_Value: https://zxinyazelhoblltcpzov.supabase.co/storage/v1/object/public/scenarios-storage/scenarios/64094b5d-a3bd-4ab2-a1d4-12391f8b0295/
       - m_Id: e511cbb8a04894fe688a42206ed3ec9a
         m_Value: https://zxinyazelhoblltcpzov.supabase.co
       - m_Id: ef7ba7328c83b46f7ae74e7dbf76ccc9
@@ -209,6 +209,7 @@ MonoBehaviour:
     - scenario.734f17f5-6725-4df2-858c-3a484f2342ea
     - scenario.0ec94cbb-72ad-44cb-b986-dcddb0333281
     - scenario.80c764b4-7d69-49c6-a891-7768aac5d62b
+    - scenario.64094b5d-a3bd-4ab2-a1d4-12391f8b0295
   m_SchemaTemplates: []
   m_GroupTemplateObjects:
   - {fileID: 11400000, guid: 9e53df21c61864c31841cd83bf87ba65, type: 2}
