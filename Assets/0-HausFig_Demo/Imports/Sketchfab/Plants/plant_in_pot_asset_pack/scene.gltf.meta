@@ -1,0 +1,121 @@
+fileFormatVersion: 2
+guid: ad6af174d0cdb40fca40822203e581c2
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 715df9372183c47e389bb6e19fbc3b52, type: 3}
+  editorImportSettings:
+    generateSecondaryUVSet: 1
+  importSettings:
+    nodeNameMethod: 1
+    animationMethod: 2
+    generateMipMaps: 1
+    texturesReadable: 0
+    defaultMinFilterMode: 9729
+    defaultMagFilterMode: 9729
+    anisotropicFilterLevel: 1
+  instantiationSettings:
+    mask: -1
+    layer: 0
+    skinUpdateWhenOffscreen: 1
+    lightIntensityFactor: 1
+    sceneObjectCreation: 2
+  assetDependencies:
+  - type: 0
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/scene.bin
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/scene.bin
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Clay_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Clay_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/PLANTS_1_wire_115115115_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/PLANTS_1_wire_115115115_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Marble_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Marble_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/PLANT_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/PLANT_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/THANCAY_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/THANCAY_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_stem1_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_stem1_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_branch1_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_branch1_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_0_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_0_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_1_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_1_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_bark_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_bark_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_cone_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_cone_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_2_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_2_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_3_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_3_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_4_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_4_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_stem_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_stem_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_branch_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_branch_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_5_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_5_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_6_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_6_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_7_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_7_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_Material_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_Material_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_02_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_02_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_01_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_leaf_01_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_trunk_01_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_trunk_01_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_Leaves_2_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_Leaves_2_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_Leaves_1_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_Leaves_1_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_Material_0_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_Material_0_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_Material_1_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_Material_1_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_Material_2_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_Material_2_baseColor.jpeg
+  - type: 1
+    originalUri: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_Material_4_baseColor.jpeg
+    assetPath: Assets/0-HausFig_Demo/Imports/Sketchfab/Plants/plant_in_pot_asset_pack/textures/Plants_Set_Material_4_baseColor.jpeg
+  reportItems: []
