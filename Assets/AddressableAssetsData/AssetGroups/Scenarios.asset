@@ -15,23 +15,23 @@ MonoBehaviour:
   m_GroupName: Scenarios
   m_GUID: 79d163d3ce0c84f49aa37feea125bfb3
   m_SerializeEntries:
-  - m_GUID: 2e2fabf13b89c4203ba1ad4733388073
-    m_Address: scenario.f05c0d0a-2efc-412a-a1d9-0b00858ae2d1.metadata
+  - m_GUID: 2b36999b7d0e145cc98c118abae60504
+    m_Address: scenario.f5fb5dfa-4b75-453f-ba14-17ae70cd2693.lightmaps
     m_ReadOnly: 0
     m_SerializedLabels:
-    - scenario.f05c0d0a-2efc-412a-a1d9-0b00858ae2d1
+    - scenario.f5fb5dfa-4b75-453f-ba14-17ae70cd2693
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 507fca56c23194775a485901d0d59dea
-    m_Address: scenario.f05c0d0a-2efc-412a-a1d9-0b00858ae2d1.scene
+  - m_GUID: 8fd81bd6dd26c4e43ad236532d6938aa
+    m_Address: scenario.f5fb5dfa-4b75-453f-ba14-17ae70cd2693.scene
     m_ReadOnly: 0
     m_SerializedLabels:
-    - scenario.f05c0d0a-2efc-412a-a1d9-0b00858ae2d1
+    - scenario.f5fb5dfa-4b75-453f-ba14-17ae70cd2693
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: d3220bd29d61646a9acbc0c4cc382639
-    m_Address: scenario.f05c0d0a-2efc-412a-a1d9-0b00858ae2d1.lightmaps
+  - m_GUID: ae87f7629208a488f8ec254997317290
+    m_Address: scenario.f5fb5dfa-4b75-453f-ba14-17ae70cd2693.metadata
     m_ReadOnly: 0
     m_SerializedLabels:
-    - scenario.f05c0d0a-2efc-412a-a1d9-0b00858ae2d1
+    - scenario.f5fb5dfa-4b75-453f-ba14-17ae70cd2693
     FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 6d40d5ac36ace45ee9a68a4556f2ad78, type: 2}

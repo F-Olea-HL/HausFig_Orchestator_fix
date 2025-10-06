@@ -214,6 +214,7 @@ MonoBehaviour:
     - scenario.aa19f280-e2f9-46fe-b512-dac28e3d5e6e
     - scenario.9f589d38-9b27-4752-b0f3-86bd2171a102
     - scenario.f05c0d0a-2efc-412a-a1d9-0b00858ae2d1
+    - scenario.f5fb5dfa-4b75-453f-ba14-17ae70cd2693
   m_SchemaTemplates: []
   m_GroupTemplateObjects:
   - {fileID: 11400000, guid: 9e53df21c61864c31841cd83bf87ba65, type: 2}
